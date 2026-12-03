@@ -88,6 +88,9 @@
   .feat p{margin:0;font-size:14px;color:var(--sub)}
 
   .shots{display:flex;gap:22px;justify-content:center;flex-wrap:wrap}
+  .shot{margin:0;text-align:center}
+  .shot img{width:200px;height:auto;display:block;border-radius:30px;border:1px solid var(--line);box-shadow:0 10px 30px rgba(60,50,30,.08);background:var(--card)}
+  .shot figcaption{font-size:14px;color:var(--sub);margin-top:10px}
   .phone{width:200px;aspect-ratio:9/19.5;border-radius:34px;background:var(--card);border:1px solid var(--line);box-shadow:0 10px 30px rgba(60,50,30,.08);display:flex;align-items:center;justify-content:center;color:var(--sub);font-size:13px;text-align:center;padding:20px}
 
   .support{display:grid;grid-template-columns:1fr 1fr;gap:28px}
@@ -294,9 +297,9 @@
     <div class="wrap">
       <div class="sec-title"><h2>画面</h2><p>公開前の画面です。変わることがあります。</p></div>
       <div class="shots">
-        <div class="phone">旅行一覧<br>(画像を入れる)</div>
-        <div class="phone">日のページ<br>(画像を入れる)</div>
-        <div class="phone">思い出の木<br>(画像を入れる)</div>
+        <figure class="shot"><img src="images/guide/01-trips.webp" alt="旅行一覧の画面" loading="lazy" width="200" height="435"><figcaption>旅行一覧</figcaption></figure>
+        <figure class="shot"><img src="images/guide/13-forecast.webp" alt="日のページの画面" loading="lazy" width="200" height="435"><figcaption>日のページ</figcaption></figure>
+        <figure class="shot"><img src="images/guide/12-memory-day.webp" alt="思い出の日の木の画面" loading="lazy" width="200" height="435"><figcaption>思い出の木</figcaption></figure>
       </div>
     </div>
   </section>
