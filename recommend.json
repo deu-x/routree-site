@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "enabled": false,
+  "cards": [
+    {
+      "id": "trip-dummy-01",
+      "place": "tripList",
+      "label": "旅のおすすめ",
+      "title": "旅行用の圧縮ポーチ",
+      "source": "楽天市場",
+      "imageURL": "https://example.com/recommend/pouch.jpg",
+      "linkURL": "https://example.com/recommend/pouch",
+      "start": null,
+      "end": null
+    },
+    {
+      "id": "packing-dummy-01",
+      "place": "packing",
+      "label": "旅のおすすめ",
+      "title": "折りたためるエコバッグ",
+      "source": "楽天市場",
+      "imageURL": "https://example.com/recommend/bag.jpg",
+      "linkURL": "https://example.com/recommend/bag",
+      "start": null,
+      "end": null
+    }
+  ]
+}

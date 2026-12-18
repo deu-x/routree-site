@@ -9,6 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/site.css">
 <style>
   :root{
     --cream:#FAF8F3; --card:#FFFFFF; --line:#E6E1D6;
@@ -25,15 +26,6 @@
   .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
   h1,h2,h3{font-family:"Zen Maru Gothic","Zen Kaku Gothic New",sans-serif;line-height:1.35;margin:0}
 
-  /* header */
-  header{position:sticky;top:0;z-index:10;background:rgba(250,248,243,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .2s}
-  header.scrolled{border-bottom-color:var(--line)}
-  .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
-  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-family:"Zen Maru Gothic",sans-serif;font-weight:700;font-size:20px;letter-spacing:.02em}
-  .brand svg{width:34px;height:34px;border-radius:8px}
-  .nav ul{list-style:none;display:flex;gap:22px;margin:0;padding:0;font-size:14px}
-  .nav ul a{color:var(--sub);text-decoration:none}
-  .nav ul a:hover{color:var(--teal)}
 
   /* hero */
   .hero{padding:72px 0 56px}
@@ -105,35 +97,41 @@
   details[open] summary::before{content:"－"}
   details p{margin:8px 0 0;color:var(--sub);font-size:14px}
 
-  footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--sub);font-size:13px}
-  footer .row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
-  footer a{color:var(--sub)}
+
+  .course-card{display:grid;grid-template-columns:1fr 1fr;background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;text-decoration:none;color:var(--ink);max-width:860px;margin:0 auto}
+  .course-card img{width:100%;height:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+  .course-card .body{padding:26px 28px;display:flex;flex-direction:column;justify-content:center}
+  .course-card .no{font-size:12px;color:var(--sub);letter-spacing:.2em}
+  .course-card h3{font-size:22px;margin:6px 0 12px}
+  .course-card .chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
+  .course-card .chips span{font-size:12px;color:var(--teal);background:var(--tealSoft);border-radius:999px;padding:2px 10px}
+  .course-card .go{color:var(--teal);font-size:14px;font-weight:500}
+  .course-card:hover{border-color:var(--teal2)}
 
   .ph{background:#FFF3C4;border-radius:4px;padding:0 4px}
 
   @media (max-width:820px){
     .hero .grid,.band,.support{grid-template-columns:1fr}
     .hero-art{max-width:300px;order:-1}
-    .stages,.feats{grid-template-columns:1fr}
-    .nav ul{gap:14px;font-size:13px}
-    .nav ul li.hide-sm{display:none}
+    .stages,.feats,.course-card{grid-template-columns:1fr}
     section{padding:56px 0}
   }
 </style>
 </head>
 <body>
 
-<header id="top">
-  <div class="wrap nav">
-    <a class="brand" href="#top" aria-label="Routree トップへ">
+<header class="site-header" id="top">
+  <div class="site-wrap site-nav">
+    <a class="site-brand" href="/" aria-label="Routree トップへ">
       <svg viewBox="0 0 120 120" aria-hidden="true"><defs><linearGradient id="ig" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#12639E"/><stop offset="1" stop-color="#28BEB8"/></linearGradient></defs><rect width="120" height="120" rx="28" fill="url(#ig)"/><path d="M34 106 C40 88 60 84 60 68 C60 60 61 54 62 48" stroke="#fff" stroke-width="6" stroke-dasharray="6 9" stroke-linecap="round" fill="none"/><path d="M59 76 C74 78 88 72 94 60" stroke="#fff" stroke-width="4.5" stroke-dasharray="4.5 8.5" stroke-linecap="round" fill="none"/><path d="M61 62 C48 58 38 50 36 40" stroke="#fff" stroke-width="4.5" stroke-dasharray="4.5 8.5" stroke-linecap="round" fill="none"/><path d="M62 46 C52 36 48 30 48 24 C48 16 54 11 62 11 C70 11 76 16 76 24 C76 30 72 36 62 46 Z" fill="#E24B4A"/><circle cx="62" cy="24" r="5" fill="#fff"/></svg>
       Routree
     </a>
     <ul>
-      <li class="hide-sm"><a href="#features">できること</a></li>
-      <li><a href="guide.html">使い方</a></li>
-      <li><a href="#support">サポート</a></li>
-      <li><a href="privacy.html">プライバシー</a></li>
+      <li class="hide-md"><a href="/#features">できること</a></li>
+      <li><a href="/courses/">モデルコース</a></li>
+      <li><a href="/guide.html">使い方</a></li>
+      <li><a href="/#support">サポート</a></li>
+      <li class="hide-sm"><a href="/privacy.html">プライバシー</a></li>
     </ul>
   </div>
 </header>
@@ -292,6 +290,22 @@
     </div>
   </section>
 
+  <!-- model courses -->
+  <section id="courses" style="padding-top:24px">
+    <div class="wrap">
+      <div class="sec-title"><h2>モデルコース</h2><p>Routree で組んだ旅程の例です。</p></div>
+      <a class="course-card" href="/courses/02-away-8days/">
+        <img src="/images/courses/02/cover.webp" alt="GIKENスタジアム" width="1600" height="1200" loading="lazy" decoding="async">
+        <div class="body">
+          <span class="no">MODEL COURSE 02</span>
+          <h3>アウェー2試合を、旅でつなぐ8日間。</h3>
+          <div class="chips"><span>8日間</span><span>車+フェリー</span></div>
+          <span class="go">コースを見る →</span>
+        </div>
+      </a>
+    </div>
+  </section>
+
   <!-- screenshots -->
   <section style="padding-top:24px">
     <div class="wrap">
@@ -328,19 +342,10 @@
   </section>
 </main>
 
-<footer>
-  <div class="wrap row">
-    <span>© 2026 Routree</span>
-    <span><a href="guide.html">使い方</a> ・ <a href="privacy.html">プライバシーポリシー</a> ・ <a href="terms.html">利用規約</a> ・ <a href="#support">サポート</a></span>
-  </div>
+<footer class="site-footer">
+  <div class="site-wrap">© 2026 Routree ・ <a href="/">トップ</a> ・ <a href="/courses/">モデルコース</a> ・ <a href="/guide.html">使い方</a> ・ <a href="/privacy.html">プライバシーポリシー</a> ・ <a href="/terms.html">利用規約</a> ・ <a href="/#support">サポート</a></div>
 </footer>
 
-<script>
-  (function(){
-    var h=document.querySelector('header');
-    function f(){ if(window.scrollY>8){h.classList.add('scrolled')}else{h.classList.remove('scrolled')} }
-    window.addEventListener('scroll',f,{passive:true}); f();
-  })();
-</script>
+<script src="/js/site.js" defer></script>
 </body>
 </html>
