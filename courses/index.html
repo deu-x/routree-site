@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>モデルコース | Routree</title>
+<meta name="description" content="Routree で組んだ旅程の例。日ごとの時間・移動・立ち寄り先をそのまま紹介します。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Routree">
+<meta property="og:title" content="モデルコース | Routree">
+<meta property="og:description" content="Routree で組んだ旅程の例。日ごとの時間・移動・立ち寄り先をそのまま紹介します。">
+<meta property="og:url" content="https://routree.app/courses/">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://routree.app/courses/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/site.css">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--cream);color:var(--ink);font-family:"Zen Kaku Gothic New",-apple-system,"Hiragino Sans",sans-serif;line-height:1.9;-webkit-font-smoothing:antialiased}
+  a{color:var(--teal)}
+  .wrap{max-width:960px;margin:0 auto;padding:0 24px}
+  h1,h2{font-family:"Zen Maru Gothic",sans-serif;line-height:1.4}
+  h1{font-size:30px;margin:48px 0 8px}
+  .lead{color:var(--sub);margin:0 0 32px}
+  .courses{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px}
+  .course{display:block;background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;text-decoration:none;color:var(--ink)}
+  .course:hover{border-color:var(--teal2)}
+  .course img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block}
+  .course .body{padding:18px 22px 22px}
+  .course .no{font-size:12px;color:var(--sub);letter-spacing:.2em}
+  .course h2{font-size:20px;margin:4px 0 12px}
+  .chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+  .chips span{font-size:12px;color:var(--teal);background:var(--tealSoft);border-radius:999px;padding:2px 10px}
+  .course .go{color:var(--teal);font-size:14px;font-weight:500}
+  .site-footer{margin-top:56px}
+  @media (max-width:640px){h1{font-size:26px}.wrap{padding:0 18px}}
+</style>
+</head>
+<body>
+<header class="site-header" id="top">
+  <div class="site-wrap site-nav">
+    <a class="site-brand" href="/" aria-label="Routree トップへ">
+      <svg viewBox="0 0 120 120" aria-hidden="true"><defs><linearGradient id="ig" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#12639E"/><stop offset="1" stop-color="#28BEB8"/></linearGradient></defs><rect width="120" height="120" rx="28" fill="url(#ig)"/><path d="M34 106 C40 88 60 84 60 68 C60 60 61 54 62 48" stroke="#fff" stroke-width="6" stroke-dasharray="6 9" stroke-linecap="round" fill="none"/><path d="M59 76 C74 78 88 72 94 60" stroke="#fff" stroke-width="4.5" stroke-dasharray="4.5 8.5" stroke-linecap="round" fill="none"/><path d="M61 62 C48 58 38 50 36 40" stroke="#fff" stroke-width="4.5" stroke-dasharray="4.5 8.5" stroke-linecap="round" fill="none"/><path d="M62 46 C52 36 48 30 48 24 C48 16 54 11 62 11 C70 11 76 16 76 24 C76 30 72 36 62 46 Z" fill="#E24B4A"/><circle cx="62" cy="24" r="5" fill="#fff"/></svg>
+      Routree
+    </a>
+    <ul>
+      <li class="hide-md"><a href="/#features">できること</a></li>
+      <li><a href="/courses/" aria-current="page">モデルコース</a></li>
+      <li><a href="/guide.html">使い方</a></li>
+      <li><a href="/#support">サポート</a></li>
+      <li class="hide-sm"><a href="/privacy.html">プライバシー</a></li>
+    </ul>
+  </div>
+</header>
+
+<main class="wrap">
+  <h1>モデルコース</h1>
+  <p class="lead">Routree で組んだ旅程の例です。日ごとの時間・移動・立ち寄り先を、そのまま紹介します。</p>
+  <div class="courses">
+    <a class="course" href="/courses/02-away-8days/">
+      <img src="/images/courses/02/cover.webp" alt="GIKENスタジアム" width="1600" height="1200" decoding="async">
+      <div class="body">
+        <span class="no">MODEL COURSE 02</span>
+        <h2>アウェー2試合を、旅でつなぐ8日間。</h2>
+        <div class="chips"><span>8日間</span><span>車+フェリー</span></div>
+        <span class="go">コースを見る →</span>
+      </div>
+    </a>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="site-wrap">© 2026 Routree ・ <a href="/">トップ</a> ・ <a href="/courses/">モデルコース</a> ・ <a href="/guide.html">使い方</a> ・ <a href="/privacy.html">プライバシーポリシー</a> ・ <a href="/terms.html">利用規約</a> ・ <a href="/#support">サポート</a></div>
+</footer>
+<script src="/js/site.js" defer></script>
+</body>
+</html>
