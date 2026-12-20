@@ -108,6 +108,9 @@
   .btn{display:inline-block;background:#fff;color:var(--blue);font-weight:700;font-size:14px;border-radius:999px;padding:10px 20px;text-decoration:none}
   .btn.is-disabled{opacity:.55;cursor:not-allowed;pointer-events:none}
   .soon{display:inline-block;margin-left:12px;font-size:12px;opacity:.9;vertical-align:middle}
+  .cta p.dl{margin:14px 0 4px;font-size:13px;opacity:1}
+  .cta .dl a{color:#fff;font-weight:700}
+  .cta p.dl-note{margin:0;font-size:12px}
   .note{margin-top:20px;font-size:11px;color:var(--sub)}
   .colophon{text-align:center;font-size:11px;color:var(--sub);margin:46px 0 0}
 
@@ -287,7 +290,9 @@
     <div>
       <h3>この旅程を Routree に取り込む</h3>
       <p>8日分の日程・時間・移動手段がそのまま入ります。行きたい日だけ使うこともできます。</p>
-      <span class="btn is-disabled" role="link" aria-disabled="true">Routree で開く</span><span class="soon">アプリ公開後に使えます</span>
+      <a class="btn" href="routree://course?id=02-away-8days">アプリに取り込む</a>
+      <p class="dl"><a href="/courses/02-away-8days/trip.routree" download>ファイルをダウンロード</a></p>
+      <p class="dl-note">Routree が入っていれば、ファイルを開くと取り込めます。取り込むときに出発日を選べます。</p>
     </div>
   </section>
 
